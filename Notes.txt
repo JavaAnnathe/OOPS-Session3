@@ -1,0 +1,16 @@
+	Class----Object
+
+	attributes--instance variables
+
+	methods
+
+	members of a class--attributes and methods
+
+	constructors--to initialize instance variables
+
+	default constructor, parameterized constructors
+
+	OOPS Features
+	1.Encapsulation and data abstraction
+	2.Inheritance-- parent class child class or super class and sub class
+	3.Polymorphism
